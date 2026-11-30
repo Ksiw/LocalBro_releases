@@ -1,32 +1,37 @@
 {
   "name": "localbro",
-  "version": "0.7.12",
-  "published_at": "2026-11-28T15:22:00Z",
+  "version": "0.7.14",
   "downloads": {
     "localbro-windows": {
-      "filename": "localbro-0.7.12-x86_64-setup.exe",
-      "url": "https://raw.githubusercontent.com/Ksiw/LocalBro_releases/main/latest/localbro-0.7.12-x86_64-setup.exe",
-      "size": 4301588
+      "filename": "localbro-0.7.14-x86_64-setup.exe",
+      "url": "https://raw.githubusercontent.com/Ksiw/LocalBro_releases/main/latest/localbro-0.7.14-x86_64-setup.exe",
+      "size": 4341884,
+      "sha256": "a033e1c942b818d81709ac7e0c925bbf4cc7466c3568ca3c64b22a1acd5b0f6a"
     },
     "localbro-debian": {
-      "filename": "localbro_0.7.12_amd64.deb",
-      "url": "https://raw.githubusercontent.com/Ksiw/LocalBro_releases/main/latest/localbro_0.7.12_amd64.deb",
-      "size": 3180044
+      "filename": "localbro_0.7.14_amd64.deb",
+      "url": "https://raw.githubusercontent.com/Ksiw/LocalBro_releases/main/latest/localbro_0.7.14_amd64.deb",
+      "size": 3212286,
+      "sha256": "171874fe1b253889c01a3f8923de33f3ec4d1bdf97dd3472ea337448574beba6"
     },
     "localbro-armbian": {
-      "filename": "localbro_0.7.12_arm64.deb",
-      "url": "https://raw.githubusercontent.com/Ksiw/LocalBro_releases/main/latest/localbro_0.7.12_arm64.deb",
-      "size": 3028838
+      "filename": "localbro_0.7.14_arm64.deb",
+      "url": "https://raw.githubusercontent.com/Ksiw/LocalBro_releases/main/latest/localbro_0.7.14_arm64.deb",
+      "size": 3046694,
+      "sha256": "4ae60e3c3b2bb26337d1423aca041002d415e08b70c11bb6be96b6bbc93ed523"
     },
     "localbro-fedora": {
-      "filename": "localbro-0.7.12-1.x86_64.rpm",
-      "url": "https://raw.githubusercontent.com/Ksiw/LocalBro_releases/main/latest/localbro-0.7.12-1.x86_64.rpm",
-      "size": 4157619
+      "filename": "localbro-0.7.14-1.x86_64.rpm",
+      "url": "https://raw.githubusercontent.com/Ksiw/LocalBro_releases/main/latest/localbro-0.7.14-1.x86_64.rpm",
+      "size": 4201385,
+      "sha256": "eb1757954fd614e341d0e9833976d9250f5de372086048769683c38f7b4e0762"
     },
     "localbro-arch": {
-      "filename": "localbro-0.7.12-1-x86_64.pkg.tar.zst",
-      "url": "https://raw.githubusercontent.com/Ksiw/LocalBro_releases/main/latest/localbro-0.7.12-1-x86_64.pkg.tar.zst",
-      "size": 3178595
+      "filename": "localbro-0.7.14-1-x86_64.pkg.tar.zst",
+      "url": "https://raw.githubusercontent.com/Ksiw/LocalBro_releases/main/latest/localbro-0.7.14-1-x86_64.pkg.tar.zst",
+      "size": 3211104,
+      "sha256": "e94a2f7028bf630f2110770b89727d1932c9d247f0267c009a1cc7a1f0019ea2"
     }
-  }
+  },
+  "published_at": "2026-11-30T11:53:37Z"
 }
